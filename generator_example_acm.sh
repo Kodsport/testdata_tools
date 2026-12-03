@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 USE_SCORING=0
+set -e
+cd "$(dirname "$0")"
 . ../../testdata_tools/gen.sh
 
 # Example test data generator for non-scoring problems.
